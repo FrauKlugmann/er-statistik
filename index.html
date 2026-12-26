@@ -302,7 +302,7 @@ function r4s3(){const thema=pick([["Geschwister","Anzahl der Geschwister","Gesch
   return [
   num(`In einer Klasse wurden die Kinder nach <b>${thema[3]}</b> gefragt. Wie viele Kinder wurden <b>insgesamt</b> befragt?`,tot,{fig:T,tip1:"In der unteren Zeile steht, wie viele Kinder die jeweilige Antwort gegeben haben.",tip2:"Ihr braucht alle Kinder – addiert die ganze untere Zeile."}),
   num(`Bestimmt den <b>Modalwert</b> der ${thema[1]}.`,m,{fig:T,tip1:"Der Modalwert ist ein Wert aus der oberen Zeile, nicht eine Anzahl von Kindern.",tip2:"Sucht in der unteren Zeile die größte Zahl. Welcher Wert steht darüber?"}),
-  num(`Wie viele ${thema[0]} haben alle befragten Kinder <b>zusammen</b>?`,c[1]+2*c[2]+3*c[3],{fig:T,tip1:"Ein Kind mit 2 ${thema[2]} zählt doppelt, ein Kind mit 3 ${thema[2]} dreifach.",tip2:"Rechnet für jede Spalte: Wert mal Anzahl der Kinder. Dann alles addieren."}),
+  num(`Wie viele ${thema[0]} haben alle befragten Kinder <b>zusammen</b>?`,c[1]+2*c[2]+3*c[3],{fig:T,tip1:`Ein Kind mit 2 ${thema[2]} zählt doppelt, ein Kind mit 3 ${thema[2]} dreifach.`,tip2:"Rechnet für jede Spalte: Wert mal Anzahl der Kinder. Dann alles addieren."}),
   num(`Bestimmt das <b>arithmetische Mittel</b> (auf eine Stelle nach dem Komma gerundet).`,mean,{fig:T,dec:1,tip1:"Ihr kennt schon die Summe aller Werte und die Anzahl der Kinder.",tip2:"Teilt die Gesamtzahl durch die Anzahl der befragten Kinder – nicht durch 4."})]}
 function r4s4(){const a=ri(52,58),b=a+ri(2,4);
   const trunc=barSVG(["Kanal A","Kanal B"],[a,b],{step:2,max:60,min:50,w:360,h:240,ytitle:"Tsd."});
